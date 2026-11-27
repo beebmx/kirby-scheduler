@@ -2,16 +2,17 @@
 
 declare(strict_types=1);
 
-namespace Beebmx\KirbScheduler\Facades;
+namespace Beebmx\KirbyScheduler\Facades;
 
-use Beebmx\KirbScheduler\Schedule as ConsoleSchedule;
+use Beebmx\KirbyScheduler\Schedule as ConsoleSchedule;
 use Kirby\Toolkit\Facade;
 
 /**
- * @method static \Beebmx\KirbScheduler\Application container()
+ * @method static \Beebmx\KirbyScheduler\Application container()
  * @method static \Illuminate\Console\Scheduling\CallbackEvent call(callable $callback, array $parameters = [])
  * @method static \Illuminate\Console\Scheduling\Event exec(string $command, array $parameters = [])
  * @method static \Illuminate\Console\Scheduling\Event[] events()
+ * @method static \Illuminate\Console\Events\ScheduledTaskFailed[] failures()
  * @method static \Illuminate\Console\Scheduling\Schedule scheduler()
  * @method static bool isReady()
  * @method static bool isRunning()
@@ -83,7 +84,7 @@ use Kirby\Toolkit\Facade;
  * @method static \Illuminate\Console\Scheduling\PendingEventAttributes yearly()
  * @method static \Illuminate\Console\Scheduling\PendingEventAttributes yearlyOn(int $month = 1, int|string $dayOfMonth = 1, string $time = '0:0')
  *
- * @see \Beebmx\KirbScheduler\Schedule
+ * @see ConsoleSchedule
  */
 final class Schedule extends Facade
 {

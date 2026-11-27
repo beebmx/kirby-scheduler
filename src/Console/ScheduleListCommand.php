@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Beebmx\KirbScheduler\Console;
+namespace Beebmx\KirbyScheduler\Console;
 
-use Beebmx\KirbScheduler\Facades\Schedule;
+use Beebmx\KirbyScheduler\Facades\Schedule;
 use Kirby\CLI\CLI;
 
 final class ScheduleListCommand

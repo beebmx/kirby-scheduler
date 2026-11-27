@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Beebmx\KirbScheduler\Cache;
+namespace Beebmx\KirbyScheduler\Cache;
 
 use Illuminate\Cache\CacheManager;
 use Illuminate\Container\Container;

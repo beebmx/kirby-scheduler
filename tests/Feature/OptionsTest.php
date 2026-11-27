@@ -1,6 +1,6 @@
 <?php
 
-use Beebmx\KirbScheduler\Schedule;
+use Beebmx\KirbyScheduler\Schedule;
 use Illuminate\Support\Carbon;
 
 beforeEach(function () {

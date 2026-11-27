@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Beebmx\KirbScheduler;
+namespace Beebmx\KirbyScheduler;
 
 use Illuminate\Container\Container;
 use Illuminate\Support\Traits\Macroable;
@@ -41,7 +41,7 @@ final class Application extends Container
 
     public function runningUnitTests(): bool
     {
-        return true;
+        return false;
     }
 
     public function getNamespace(): string

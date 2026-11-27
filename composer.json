@@ -3,14 +3,16 @@
     "description": "Scheduler offers a fresh approach to managing scheduled tasks on your server.",
     "license": "MIT",
     "type": "kirby-plugin",
-    "version": "1.0.7",
+    "version": "2.0.0",
     "homepage": "https://github.com/beebmx/kirby-scheduler",
     "keywords": [
         "schedule",
         "scheduler",
         "kirby",
         "kirby-plugin",
-        "kirby5"
+        "kirby4",
+        "kirby5",
+        "kirby6"
     ],
     "authors": [
         {
@@ -19,25 +21,27 @@
         }
     ],
     "require": {
-        "php": "^8.3",
-        "getkirby/composer-installer": "^1.1",
-        "dragonmantank/cron-expression": "^3.0",
-        "guzzlehttp/guzzle": "^7.10",
-        "illuminate/bus": "^12.0",
-        "illuminate/cache": "^12.0",
-        "illuminate/config": "^12.0",
-        "illuminate/console": "^12.0",
-        "illuminate/container": "^12.0",
-        "illuminate/events": "^12.0",
-        "illuminate/filesystem": "^12.0"
+        "php": "^8.4",
+        "getkirby/composer-installer": "^1.2",
+        "dragonmantank/cron-expression": "^3.6",
+        "guzzlehttp/guzzle": "^7.10 || ^8.6",
+        "illuminate/bus": "^12.0 || ^13.2",
+        "illuminate/cache": "^12.0 || ^13.2",
+        "illuminate/config": "^12.0 || ^13.2",
+        "illuminate/console": "^12.0 || ^13.2",
+        "illuminate/container": "^12.0 || ^13.2",
+        "illuminate/events": "^12.0 || ^13.2",
+        "illuminate/filesystem": "^12.0 || ^13.2",
+        "illuminate/support": "^12.0 || ^13.2"
     },
     "require-dev": {
-        "getkirby/cms": "^5.0",
-        "laravel/pint": "^1.0",
-        "pestphp/pest": "^4.0",
-        "spatie/ray": "^1.0",
-        "getkirby/cli": "^1.7",
-        "mockery/mockery": "^1.6"
+        "getkirby/cli": "^1.7 || ^2.1",
+        "getkirby/cms": "^4.0 || ^5.0 || ^6.0",
+        "laravel/pint": "^1.32",
+        "pestphp/pest": "^5.0"
+    },
+    "conflict": {
+        "getkirby/cms": "<4.0"
     },
     "config": {
         "allow-plugins": {
@@ -47,10 +51,11 @@
     },
     "autoload": {
         "files": [
-            "helpers.php"
+            "helpers.php",
+            "aliases.php"
         ],
         "psr-4": {
-            "Beebmx\\KirbScheduler\\": "src/"
+            "Beebmx\\KirbyScheduler\\": "src/"
         }
     },
     "autoload-dev": {
@@ -59,12 +64,16 @@
         }
     },
     "scripts": {
-        "test": [
+        "test-setup": [
             "php tests/helpers.php",
             "vendor/bin/pest"
-        ]
+        ],
+        "test": "@php -d auto_prepend_file=tests/constants.php vendor/bin/pest"
     },
     "extra": {
+        "kirby": {
+            "compatible": "^4.0 || ^5.0 || ^6.0"
+        },
         "kirby-cms-path": false,
         "kirby-plugin-path": "tests/Fixtures/site/plugins"
     },

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Beebmx\KirbScheduler\Enums;
+namespace Beebmx\KirbyScheduler\Enums;
 
 enum Process: string
 {

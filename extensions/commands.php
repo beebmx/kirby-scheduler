@@ -1,9 +1,9 @@
 <?php
 
-use Beebmx\KirbScheduler\Console\ScheduleListCommand;
-use Beebmx\KirbScheduler\Console\ScheduleRunCommand;
-use Beebmx\KirbScheduler\Console\ScheduleTestCommand;
-use Beebmx\KirbScheduler\Console\ScheduleWorkCommand;
+use Beebmx\KirbyScheduler\Console\ScheduleListCommand;
+use Beebmx\KirbyScheduler\Console\ScheduleRunCommand;
+use Beebmx\KirbyScheduler\Console\ScheduleTestCommand;
+use Beebmx\KirbyScheduler\Console\ScheduleWorkCommand;
 
 return [
     'schedule:run' => [

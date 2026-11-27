@@ -1,1 +1,1 @@
-(function(){"use strict";window.panel.plugin("beebmx/kirby-scheduler",{})})();
+window.panel.plugin(`beebmx/scheduler`,{});
